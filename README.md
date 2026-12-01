@@ -1,1 +1,2 @@
 # odin-recipes
+Odin Recipes is a simple recipe website I’m building for The Odin Project. The homepage will link to individual recipe pages with ingredients and step-by-step instructions. This project helps me practice structuring pages in HTML and linking them together.
